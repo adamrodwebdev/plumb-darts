@@ -6,6 +6,13 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Security
+
+- Dev tooling: `cross-spawn` goes from 7.0.6 to 7.1.1 for GHSA-ghv9-86vm-4v8m (critical, Windows),
+  GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f (high). The 7.1.1 fix was published on 28 November and
+  is over 7 days old. It comes in through ESLint; none of this tooling ships in
+  the game.
+
 ### Changed
 
 - The 3D models are ours, and no longer in this public repository: they live in a private one,

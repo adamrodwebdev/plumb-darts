@@ -8,10 +8,10 @@ All notable changes to this project are written here. The format follows
 
 ### Security
 
-- Dev tooling: `minimatch` goes from 11.0.5 to 11.0.9 (the `overrides` floor raised) for
-  GHSA-cf2h-pxjq-68xw (high), GHSA-hqmv-qgp3-jx75 and GHSA-c859-jr93-m5j4 (moderate). Left:
-  GHSA-3924-r96c-gp9w (low), fixed in 11.0.10 of 30 November; that update comes on 8 December, once
-  it is 7 days old. None of this tooling ships in the game.
+- Dev tooling: `minimatch` goes from 11.0.5 to 11.0.10 (the `overrides` floor raised) for
+  GHSA-cf2h-pxjq-68xw (high), GHSA-hqmv-qgp3-jx75 and GHSA-c859-jr93-m5j4 (moderate), then to
+  11.0.10 (published 30 November, 7 days old on 7 December) for GHSA-3924-r96c-gp9w (low). None of
+  this tooling ships in the game.
 
 ### Changed
 

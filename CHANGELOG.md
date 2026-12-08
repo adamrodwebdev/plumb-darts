@@ -6,6 +6,13 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Security
+
+- Dev tooling: `minimatch` goes from 11.0.5 to 11.0.10 (the `overrides` floor raised) for
+  GHSA-cf2h-pxjq-68xw (high), GHSA-hqmv-qgp3-jx75 and GHSA-c859-jr93-m5j4 (moderate), then to
+  11.0.10 (published 30 November, 7 days old on 7 December) for GHSA-3924-r96c-gp9w (low). None of
+  this tooling ships in the game.
+
 ### Changed
 
 - The 3D models are ours, and no longer in this public repository: they live in a private one,

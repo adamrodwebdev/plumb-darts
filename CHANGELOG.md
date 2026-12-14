@@ -6,6 +6,12 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Security
+
+- **Vite 8.3.8** closes CVE-2026-140097 (critical): its development server could run code sent inside an
+  address. The published build was not affected. Neither `npm audit` nor GitHub's alerts knew this flaw yet
+  on 14 December 2026.
+
 ### Changed
 
 - The 3D models are ours, and no longer in this public repository: they live in a private one,

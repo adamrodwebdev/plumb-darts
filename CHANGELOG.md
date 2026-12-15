@@ -8,6 +8,10 @@ All notable changes to this project are written here. The format follows
 
 ### Security
 
+- Dev tooling: `cross-spawn` goes from 7.0.6 to 7.1.1 for GHSA-ghv9-86vm-4v8m (critical, Windows),
+  GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f (high). The 7.1.1 fix was published on 28 November and
+  is over 7 days old. It comes in through ESLint; none of this tooling ships in
+  the game.
 - **Vite 8.3.8** closes CVE-2026-140097 (critical): its development server could run code sent inside an
   address. The published build was not affected. Neither `npm audit` nor GitHub's alerts knew this flaw yet
   on 14 December 2026.

@@ -12,6 +12,9 @@ All notable changes to this project are written here. The format follows
   GHSA-cf2h-pxjq-68xw (high), GHSA-hqmv-qgp3-jx75 and GHSA-c859-jr93-m5j4 (moderate), then to
   11.0.10 (published 30 November, 7 days old on 7 December) for GHSA-3924-r96c-gp9w (low). None of
   this tooling ships in the game.
+- **Vite 8.3.8** closes CVE-2026-140097 (critical): its development server could run code sent inside an
+  address. The published build was not affected. Neither `npm audit` nor GitHub's alerts knew this flaw yet
+  on 14 December 2026.
 
 ### Changed
 

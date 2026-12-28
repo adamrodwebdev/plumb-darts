@@ -25,7 +25,7 @@
   },
   "dependencies": {
     "gsap": "3.15.1",
-    "three": "0.187.0"
+    "three": "0.188.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.13.0",
@@ -36,7 +36,7 @@
     "@playwright/test": "1.64.0",
     "@tsconfig/node24": "^24.0.5",
     "@types/node": "^24.13.4",
-    "@types/three": "0.187.0",
+    "@types/three": "0.188.0",
     "@vitest/eslint-plugin": "^1.6.27",
     "eslint": "^10.10.0",
     "eslint-config-prettier": "^10.1.8",
